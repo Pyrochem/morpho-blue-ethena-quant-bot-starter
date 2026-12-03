@@ -11,7 +11,7 @@ TELEGRAM_BOT_TOKEN = os.getenv("TELEGRAM_BOT_TOKEN", "").strip()
 TELEGRAM_CHAT_ID = os.getenv("TELEGRAM_CHAT_ID", "").strip()
 RAPIDAPI_HUB_URL = os.getenv(
     "RAPIDAPI_HUB_URL",
-    f"https://rapidapi.com/infio-infio-quant/api/defi-quant-multi-protocol-yield-risk-api",
+    f"https://rapidapi.com/molirforge-molirforge-mcp/api/defi-quant-multi-protocol-yield-risk-api",
 ).strip()
 
 # Optional override if testing against Render or localhost directly
